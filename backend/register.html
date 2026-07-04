@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Registration Form</title>
+</head>
+<body>
+
+    <h2>Job Registration Form</h2>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <!-- Name -->
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname" required><br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <!-- Languages Known -->
+        <label>Languages Known:</label><br>
+        <input type="checkbox" name="language" value="English"> English
+        <input type="checkbox" name="language" value="Hindi"> Hindi
+        <input type="checkbox" name="language" value="Tamil"> Tamil
+        <input type="checkbox" name="language" value="Telugu"> Telugu
+        <br><br>
+
+        <!-- Email -->
+        <label>Email ID:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <!-- Contact Number -->
+        <label>Contact Number:</label><br>
+        <input type="tel" name="contact" required><br><br>
+
+        <!-- Address -->
+        <label>Address for Communication:</label><br>
+        <textarea name="address" rows="4" cols="40"></textarea>
+        <br><br>
+
+        <!-- Job Location -->
+        <label>Preferred Job Location:</label><br>
+        <select name="location">
+            <option value="">--Select Location--</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Bangalore">Bangalore</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Delhi">Delhi</option>
+        </select>
+        <br><br>
+
+        <!-- About Applicant -->
+        <label>Describe Yourself:</label><br>
+        <textarea name="about" rows="5" cols="50"
+                  placeholder="Write about your skills, experience and achievements"></textarea>
+        <br><br>
+
+        <!-- Upload CV -->
+        <label>Upload CV:</label><br>
+        <input type="file" name="cv" accept=".pdf,.doc,.docx">
+        <br><br>
+
+        <!-- Buttons -->
+        <input type="reset" value="Clear Form">
+        <input type="submit" value="Submit Application">
+
+    </form>
+
+</body>
+</html>
